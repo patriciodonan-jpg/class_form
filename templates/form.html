@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Fee Stress Registration</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>No Fee Stress Registration</h1>
+    <form action="/review" method="post" id="form">
+        <p class="register-details">Register your details</p>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name(In Block Letters)" maxlength="50" required>
+        <br><br>
+
+        <label for="index">Index Number:</label>
+        <input type="text" id="index" name="index" placeholder="Enter your index number" maxlength="10" required>
+        <br><br>
+
+        <label for="ghid">Ghana Card ID:</label>
+        <input type="text" id="ghid" name="ghid" placeholder="Enter your Ghana Card ID" maxlength="14" required>
+        <br><br>
+
+        <p class="register-details">Are you on a scholarship?</p>
+        <div class="choice">
+            <input type="radio" id="que1-yes" name="que1" value="Yes" required>
+            <label for="que1-yes">Yes</label>
+            <input type="radio" id="que1-no" name="que1" value="No">
+            <label for="que1-no">No</label>
+        </div>
+        <br>
+
+        <p class="register-details">Do you have any disabilities?</p>
+        <div class="choice">
+            <input type="radio" id="que2-yes" name="que2" value="Yes" required>
+            <label for="que2-yes">Yes</label>
+            <input type="radio" id="que2-no" name="que2" value="No">
+            <label for="que2-no">No</label>
+        </div>
+        <br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" maxlength="10"
+                pattern="[0-9]{10}" inputmode="numeric"
+                title="Enter a 10-digit phone number" required>
+        <br><br>
+
+        <input type="submit" value="Review and Submit">
+    </form>
+</body>
+</html>

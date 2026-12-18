@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Your Details</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Please Verify Your Details</h1>
+    <div class = "review">
+        <table class="review">
+            <tr><th>Name</th><td>{{ name }}</td></tr>
+            <tr><th>Index Number</th><td>{{ index }}</td></tr>
+            <tr><th>Ghana Card ID</th><td>{{ ghid }}</td></tr>
+            <tr><th>Scholarship</th><td>{{ que1 }}</td></tr>
+            <tr><th>Disability</th><td>{{ que2 }}</td></tr>
+            <tr><th>Phone Number</th><td>{{ phone }}</td></tr>
+        </table>
+
+        <form action="/submit" method="post">
+            <input type="hidden" name="name" value="{{ name }}">
+            <input type="hidden" name="index" value="{{ index }}">
+            <input type="hidden" name="ghid" value="{{ ghid }}">
+            <input type="hidden" name="que1" value="{{ que1 }}">
+            <input type="hidden" name="que2" value="{{ que2 }}">
+            <input type="hidden" name="phone" value="{{ phone }}">
+            <div class="actions">
+                <button type="button" class="btn secondary" onclick="history.back()">Edit</button>
+                <input type="submit" class="btn" value="Send">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

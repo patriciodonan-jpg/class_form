@@ -1,0 +1,280 @@
+:root {
+  --bg-primary: #071A12;
+  --bg-card: #0D291D;
+  --bg-input: #102D20;
+
+  --green-primary: #10B981;
+  --green-secondary: #164E37;
+  --green-border: #285B43;
+
+  --text-primary: #FFFFFF;
+  --text-label: #D1FAE5;
+  --text-secondary: #A7C5B5;
+  --text-placeholder: #789889;
+
+  --color-error: #F87171;
+  --color-success: #34D399;
+}
+
+/* Base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--green-primary);
+    margin: 20px 0;
+}
+
+/* Cards (form, review, thank-you) */
+#form,
+.card {
+    max-width: 480px;
+    margin: 0 auto 40px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--green-border);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card {
+    text-align: center;
+}
+
+#register-details,
+.register-details {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 0;
+    color: var(--text-primary);
+}
+
+/* Labels and questions */
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: var(--text-label);
+}
+
+#form p {
+    margin-bottom: 6px;
+    color: var(--text-label);
+}
+
+/* Text and phone inputs */
+input[type="text"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--green-border);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 1rem;
+}
+
+input::placeholder {
+    color: var(--text-placeholder);
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus {
+    outline: none;
+    border-color: var(--green-primary);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+}
+
+/* Yes / No toggle buttons */
+.choice {
+    display: flex;
+    gap: 10px;
+    position: relative;
+}
+
+.choice input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.choice label {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 0;
+    border: 2px solid var(--green-border);
+    border-radius: 6px;
+    background-color: var(--bg-input);
+    color: var(--text-label);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.choice label:hover {
+    border-color: var(--green-primary);
+}
+
+.choice input[type="radio"]:checked + label {
+    background-color: var(--green-primary);
+    border-color: var(--green-primary);
+    color: var(--bg-primary);
+}
+
+.choice input[type="radio"]:focus-visible + label {
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.35);
+}
+
+/* Main submit button (form page only) */
+#form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--green-primary);
+    color: var(--bg-primary);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#form input[type="submit"]:hover {
+    background-color: var(--color-success);
+}
+
+/* Review table */
+.review {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.review th,
+.review td {
+    padding: 10px;
+    border-bottom: 1px solid var(--green-border);
+}
+
+.review th {
+    width: 40%;
+    color: var(--text-secondary);
+    font-weight: normal;
+}
+
+.review td {
+    color: var(--text-primary);
+    word-break: break-word;
+}
+
+/* Edit and Send side by side */
+.actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    background-color: var(--green-primary);
+    color: var(--bg-primary);
+    border: 2px solid var(--green-primary);
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--color-success);
+    border-color: var(--color-success);
+}
+
+.btn.secondary {
+    background-color: transparent;
+    color: var(--green-primary);
+}
+
+.btn.secondary:hover {
+    background-color: var(--green-secondary);
+    color: var(--text-primary);
+}
+
+/* Messages (for later validation) */
+.error   { color: var(--color-error); }
+.success { color: var(--color-success); }
+
+/* Set's the header to white color */
+#form #register-details {
+    color: var(--text-primary);
+}
+
+/* Landing page */
+.card h2 {
+    margin-top: 0;
+    color: var(--green-primary);
+}
+
+.intro {
+    color: var(--text-secondary);
+}
+
+.info {
+    text-align: left;
+    margin: 20px 0;
+}
+
+.info h3 {
+    color: var(--text-label);
+    font-size: 1rem;
+    margin: 18px 0 6px;
+}
+
+.info p,
+.info li {
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0 0 6px;
+}
+
+.info ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    text-align: left;
+    margin-bottom: 16px;
+    padding: 12px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--green-border);
+    border-radius: 8px;
+}
+
+.consent input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: var(--green-primary);
+    flex-shrink: 0;
+}
+
+.consent label {
+    margin-bottom: 0;
+    font-weight: normal;
+    color: var(--text-primary);
+}
